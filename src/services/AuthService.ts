@@ -52,15 +52,6 @@ export class AuthService {
     const scope = input.scope ?? DEFAULT_SCOPE;
     const normalizedRedirectUri = this.normalizeRedirectUri(input.redirectUri);
 
-    if (this.canUsePopup()) {
-      try {
-        return await this.requestPopupToken(input.clientId, scope);
-      } catch {
-        this.startRedirectFlow(input.clientId, normalizedRedirectUri, scope);
-        throw new RedirectStartedError();
-      }
-    }
-
     this.startRedirectFlow(input.clientId, normalizedRedirectUri, scope);
     throw new RedirectStartedError();
   }
@@ -111,54 +102,6 @@ export class AuthService {
     const parsed = new URL(value);
     parsed.hash = "";
     return parsed.toString();
-  }
-
-  private canUsePopup(): boolean {
-    const googleApi = this.googleResolver();
-    return typeof googleApi?.accounts?.oauth2?.initTokenClient === "function";
-  }
-
-  private requestPopupToken(clientId: string, scope: string): Promise<string> {
-    const googleApi = this.googleResolver();
-    if (!googleApi) {
-      return Promise.reject(new Error("Google Identity Services script is not available."));
-    }
-
-    return new Promise<string>((resolve, reject) => {
-      let settled = false;
-
-      const tokenClient = googleApi.accounts.oauth2.initTokenClient({
-        client_id: clientId,
-        scope,
-        callback: (tokenResponse: GoogleOAuthTokenResponse) => {
-          if (settled) {
-            return;
-          }
-          settled = true;
-
-          if (tokenResponse.error) {
-            reject(new Error(`OAuth error: ${tokenResponse.error}`));
-            return;
-          }
-
-          if (!tokenResponse.access_token) {
-            reject(new Error("OAuth access token could not be received."));
-            return;
-          }
-
-          resolve(tokenResponse.access_token);
-        },
-        error_callback: () => {
-          if (settled) {
-            return;
-          }
-          settled = true;
-          reject(new Error("OAuth popup flow failed."));
-        },
-      });
-
-      tokenClient.requestAccessToken({ prompt: "consent" });
-    });
   }
 
   private startRedirectFlow(clientId: string, redirectUri: string, scope: string): void {
