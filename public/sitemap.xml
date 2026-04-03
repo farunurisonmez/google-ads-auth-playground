@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+  <url>
+    <loc>http://localhost/?lang=en</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=tr</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=zh-CN</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=fr</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=pt</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=ru</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=hi</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=ja</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=de</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=ko</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=es</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=ar</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+  <url>
+    <loc>http://localhost/?lang=it</loc>
+    <lastmod>2026-04-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="http://localhost/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="tr" href="http://localhost/?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="http://localhost/?lang=zh-CN" />
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="pt" href="http://localhost/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="http://localhost/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="hi" href="http://localhost/?lang=hi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="http://localhost/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="http://localhost/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="ko" href="http://localhost/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="http://localhost/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="ar" href="http://localhost/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="it" href="http://localhost/?lang=it" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost/?lang=en" />
+  </url>
+</urlset>

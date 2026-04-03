@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Ads OAuth2 Playground | Google Ads API Auth & Account Explorer</title>
+    <meta
+      id="meta-description"
+      name="description"
+      content="Google Ads OAuth2 Playground is a browser-based tool to authenticate with Google OAuth2, test Google Ads API account access, and inspect campaign metrics with multilingual UI support."
+    />
+    <meta
+      id="meta-keywords"
+      name="keywords"
+      content="Google Ads OAuth2, Google Ads API test tool, Google Ads account explorer, OAuth2 access token, developer token tester, GAQL campaign query"
+    />
+    <meta id="meta-application-name" name="application-name" content="Google Ads OAuth2 Playground" />
+    <meta name="author" content="Google Ads OAuth2 Playground" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta
+      name="googlebot"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f3f7fd" media="(prefers-color-scheme: light)" />
+    <link id="canonical-link" rel="canonical" href="http://localhost/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Google Ads OAuth2 Playground" />
+    <meta
+      id="meta-og-title"
+      property="og:title"
+      content="Google Ads OAuth2 Playground | Google Ads API Auth & Account Explorer"
+    />
+    <meta
+      id="meta-og-description"
+      property="og:description"
+      content="Authenticate with Google OAuth2, list accessible Google Ads accounts, and inspect campaign metrics in one browser-based tool."
+    />
+    <meta id="meta-og-url" property="og:url" content="http://localhost/" />
+    <meta id="meta-og-image" property="og:image" content="/favicon.svg" />
+    <meta id="meta-og-locale" property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta id="meta-twitter-title" name="twitter:title" content="Google Ads OAuth2 Playground" />
+    <meta
+      id="meta-twitter-description"
+      name="twitter:description"
+      content="Google Ads OAuth2 and API testing tool with account listing and campaign analytics preview."
+    />
+    <meta id="meta-twitter-image" name="twitter:image" content="/favicon.svg" />
+
+    <script id="structured-data" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "#website",
+            "url": "/",
+            "name": "Google Ads OAuth2 Playground",
+            "description": "Browser-based Google Ads OAuth2 and API exploration tool.",
+            "inLanguage": ["en", "tr", "zh-CN", "fr", "pt", "ru", "hi", "ja", "de", "ko", "es", "ar", "it"]
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "#webapp",
+            "name": "Google Ads OAuth2 Playground",
+            "url": "/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and a modern browser",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Google OAuth2 popup and redirect authentication flows",
+              "Google Ads accessible account discovery",
+              "Campaign query preview using GAQL over last 30 days",
+              "Multilingual UI and theme preferences",
+              "Onboarding tutorial with guided spotlight"
+            ],
+            "about": {
+              "@type": "Thing",
+              "name": "Google Ads API and OAuth2 testing"
+            },
+            "mainEntityOfPage": {
+              "@id": "#website"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "@id": "#howto-connect-google-ads",
+            "name": "Connect Google Ads API and inspect account data",
+            "description": "Authenticate with Google OAuth2, set API credentials, and retrieve account and campaign data.",
+            "totalTime": "PT2M",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Enter OAuth2 Client ID",
+                "text": "Provide your Google OAuth2 Client ID and confirm the redirect URI."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Sign in with Google",
+                "text": "Use the built-in OAuth2 flow to generate an access token."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Add Developer Token",
+                "text": "Enter your Google Ads Developer Token and optional manager customer ID."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "List accounts and view campaigns",
+                "text": "Fetch accessible accounts, pick an account, and review campaign metrics."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can this tool call Google Ads API directly from the browser?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Direct browser requests can fail due to CORS policy. The playground includes fallback sample data for exploratory workflows."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which Google Ads flows are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The app supports OAuth2 token authentication, accessible customer listing, and campaign metric preview over the last 30 days."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is the app free to use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The tool itself is free and intended for testing and debugging OAuth2 and Google Ads API integration flows."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <main>
+      <div id="app"></div>
+    </main>
+    <noscript>
+      JavaScript is required to run this Google Ads OAuth2 and API testing application.
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+# Google Ads OAuth2 Playground
+
+> Browser-based Google Ads OAuth2 and API testing playground with multilingual interface support.
+
+## Canonical URL
+- http://localhost/?lang=en
+
+## Localized Entry Points
+- http://localhost/?lang=en
+- http://localhost/?lang=tr
+- http://localhost/?lang=zh-CN
+- http://localhost/?lang=fr
+- http://localhost/?lang=pt
+- http://localhost/?lang=ru
+- http://localhost/?lang=hi
+- http://localhost/?lang=ja
+- http://localhost/?lang=de
+- http://localhost/?lang=ko
+- http://localhost/?lang=es
+- http://localhost/?lang=ar
+- http://localhost/?lang=it
+
+## Product Summary
+- Tests Google OAuth2 token flows (popup + redirect fallback)
+- Lists accessible Google Ads customers
+- Runs GAQL campaign queries (last 30 days)
+- Provides sample fallback data for CORS/API failures
+- Supports light/dark theme and guided onboarding
+
+## Structured Data
+- JSON-LD graph includes: WebSite, WebApplication, HowTo, FAQPage
+
+## Crawl Guidance
+- Preferred indexing target: language-specific route with `?lang={code}`
+- Primary language: English (`lang=en`)
+- App requires JavaScript for full functionality
